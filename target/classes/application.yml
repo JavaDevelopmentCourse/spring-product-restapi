@@ -1,0 +1,15 @@
+#datasource specific properties
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/productappapi
+    username: root
+    password: root		
+
+#jpa specific properties
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8081

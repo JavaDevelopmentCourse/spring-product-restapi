@@ -1,0 +1,21 @@
+package com.productapp;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+import com.productapp.service.IProductService;
+
+@SpringBootApplication
+public class SpringRestapiProductappApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(SpringRestapiProductappApplication.class, args);
+	}
+
+	@Autowired
+	private IProductService productService;
+
+
+}
